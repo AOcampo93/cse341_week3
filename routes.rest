@@ -35,5 +35,38 @@ content-type: application/json
 DELETE http://localhost:3000/contacts/68db99d2f0caaac69772657a HTTP/1.1
 
 
-////////////////////////////////////////
 // PRODUCTION Deploy
+
+
+### Get all contacts
+GET https://cse341-week3-aoaj.onrender.com/contacts
+
+### Get contact by id   
+GET https://cse341-week3-aoaj.onrender.com/contacts/68d1b844873f27b5e07a8537
+
+### Create contact
+POST https://cse341-week3-aoaj.onrender.com/contacts HTTP/1.1
+content-type: application/json
+
+{
+    "firstName":"Ashley",
+    "lastName":"Weaver",
+    "email":"aWeaver@test.com",
+    "favoriteColor":"Brown",
+    "birthday":"06/19/2000"
+}
+
+### PUT contact
+PUT https://cse341-week3-aoaj.onrender.com/contacts/68d1b844873f27b5e07a8537 HTTP/1.1
+content-type: application/json
+
+{
+    "firstName":"Sarah",
+    "lastName":"Birch",
+    "email":"test@gmail.com",
+    "favoriteColor":"Green",
+    "birthday":"12/12/20"
+}
+
+### DELETE contact
+DELETE https://cse341-week3-aoaj.onrender.com/contacts/68d1b844873f27b5e07a8537 HTTP/1.1
